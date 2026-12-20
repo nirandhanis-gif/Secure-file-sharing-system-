@@ -404,3 +404,4 @@ class VaultApp(tk.Tk):
 if __name__ == "__main__":
     init_db()
     VaultApp().mainloop()
+    
